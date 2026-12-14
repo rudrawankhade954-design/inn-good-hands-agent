@@ -1,0 +1,20 @@
+[
+  {
+    "source": "https://inngoodhand.com/",
+    "type": "official_website",
+    "notes": "Homepage reviewed: tagline, philosophy, Pet Grooming and Puppy Intro Groom service descriptions, Nail Bar services (Gel Polish, Poly Gel Extensions, Russian Dry Manicure, Russian Dry Pedicure), before/after gallery, team (founder Rashi and two dog co-founders), 3-step booking process with live CCTV viewing, shop timings, address, phone, WhatsApp, email, Instagram and 'Book A Session' enquiry form fields (name, 10-digit phone, email, service category, message). No prices are shown.",
+    "fetched": "2026-12-14"
+  },
+  {
+    "source": "https://inngoodhand.com/privacy-policy/",
+    "type": "official_policy_page",
+    "notes": "Privacy Policy and Disclaimer reviewed: collects name, email, phone and appointment details; uses them for enquiries, appointments, service improvements and service-related communications; supports access, correction and deletion requests; contact email enquiry@inngoodhand.com. No cancellation, refund, no-show or payment terms are published.",
+    "fetched": "2026-12-14"
+  },
+  {
+    "source": "https://inngoodhand.com/page-sitemap.xml",
+    "type": "website_sitemap",
+    "notes": "Sitemap reviewed: the public site contains the homepage and the privacy policy page only, so no separate services, pricing or booking pages exist.",
+    "fetched": "2026-12-14"
+  }
+]

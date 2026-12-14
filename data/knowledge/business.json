@@ -1,0 +1,182 @@
+{
+  "name": "Inn Good Hands",
+  "website": "https://inngoodhand.com/",
+  "website_status": "Inn Good Hands publishes an official website, reviewed for this demo build on 2026-12-14. The site lists its pet grooming and nail bar services, team, shop timings, address, phone, WhatsApp, email and enquiry form, but no prices, no booking calendar and no live availability. Final prices, appointment slots and confirmations must be confirmed directly with Inn Good Hands.",
+  "facts": [
+    {
+      "key": "identity",
+      "value": "Inn Good Hands is a pet grooming studio and nail bar in Peddar Road, Mumbai, where pet grooming and nail care for people are offered in the same space.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage tagline 'Where self-care meets paw care', with pet grooming and nail bar services listed together.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "The business describes itself this way; confirm current services directly with Inn Good Hands."
+    },
+    {
+      "key": "location",
+      "value": "Inn Good Hands, A-3, Floor-Grd, Plot-23, A/D Wing, Poornima Apartment, Peddar Road, Mumbai 400026.",
+      "confidence": "verified_on_official_website",
+      "note": "Address shown in the website footer and contact section. The site spells it 'Peddar Road'.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Confirm the entrance and floor with Inn Good Hands before visiting, since the studio is inside an apartment building."
+    },
+    {
+      "key": "phone",
+      "value": "+91 9820633006",
+      "confidence": "verified_on_official_website",
+      "note": "Phone number in the website header and footer, linked as tel:+919820633006.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot place calls."
+    },
+    {
+      "key": "whatsapp",
+      "value": "+91 9820633006 (wa.me/919820633006)",
+      "confidence": "verified_on_official_website",
+      "note": "Website WhatsApp button links to wa.me/919820633006.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype is not connected to WhatsApp and cannot send messages."
+    },
+    {
+      "key": "email",
+      "value": "enquiry@inngoodhand.com",
+      "confidence": "verified_on_official_website",
+      "note": "Enquiry email shown in the website footer and privacy policy.",
+      "source_url": "https://inngoodhand.com/privacy-policy/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot send email."
+    },
+    {
+      "key": "instagram",
+      "value": "https://www.instagram.com/inngoodhandsofficial/",
+      "confidence": "verified_on_official_website",
+      "note": "Instagram profile linked from the website footer.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot access or post to Instagram."
+    },
+    {
+      "key": "hours",
+      "value": "Shop timings are listed as Monday to Sunday, 11:00 AM to 8:00 PM.",
+      "confidence": "verified_on_official_website",
+      "note": "Timings shown in the website footer under 'Shop Timings'.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Website listing only; confirm holiday timings and today's availability with Inn Good Hands."
+    },
+    {
+      "key": "services",
+      "value": "Pet grooming for dogs and cats, including a full-body bath with premium products, breed-specific haircuts and styling, nail trimming and paw care, ear cleaning and teeth brushing, and a sanitary trim and deodorising; plus a Puppy Intro Groom for first-time grooming visits.",
+      "confidence": "verified_on_official_website",
+      "note": "Service descriptions and inclusions listed in the Pet Grooming and Puppy Intro Groom sections of the website.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Website service descriptions only; exact treatments, suitability and appointment availability must be confirmed directly."
+    },
+    {
+      "key": "nail_bar",
+      "value": "A nail bar for people offering Gel Polish, Poly Gel Extensions, Russian Dry Manicure and Russian Dry Pedicure, with listed preparation, shaping and finishing steps.",
+      "confidence": "verified_on_official_website",
+      "note": "Nail Bar service sections and inclusions on the website.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Website service descriptions only; confirm current nail services, timing and prices directly."
+    },
+    {
+      "key": "pets",
+      "value": "Pet grooming is described as suitable for all breeds, anxious pets, puppies, kittens and senior pets.",
+      "confidence": "verified_on_official_website",
+      "note": "The website's 'Best For' notes for Pet Grooming and Puppy Intro Groom.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Confirm your pet's suitability and the current appointment when booking."
+    },
+    {
+      "key": "booking",
+      "value": "Appointments are requested by phone or WhatsApp on +91 9820633006, by email at enquiry@inngoodhand.com, or through the website's 'Book A Session' enquiry form, which asks for name, a 10-digit phone number, email, service category (Pet Grooming or Nail Bar) and a message. No live booking calendar or slot selection is published.",
+      "confidence": "verified_on_official_website",
+      "note": "Contact form fields and the website header/footer contact details; no calendar or instant confirmation found.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot submit the form, hold a slot or confirm an appointment."
+    },
+    {
+      "key": "pricing",
+      "value": "No grooming, nail bar or treatment prices are published on the website.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage and privacy policy reviewed; no rates, package prices or add-on charges are shown.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Inn Good Hands quotes current prices directly; this prototype cannot quote or confirm a price."
+    },
+    {
+      "key": "cctv",
+      "value": "The website says pets can be watched during their grooming session live through CCTV.",
+      "confidence": "verified_on_official_website",
+      "note": "Step 2 of the website's '3 Simple Steps' section.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Website statement only; confirm camera access arrangements with Inn Good Hands."
+    },
+    {
+      "key": "team",
+      "value": "The website names Rashi as founder and describes two dog co-founders, the Chief Happiness Officer and Chief Vibe Officer.",
+      "confidence": "verified_on_official_website",
+      "note": "Team section of the website.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "No individual groomer or nail technician names, credentials or assignments are published."
+    },
+    {
+      "key": "privacy_policy",
+      "value": "A privacy policy and disclaimer are published, covering collection of name, email, phone and appointment details, use for enquiries and appointments, and requests for access, correction or deletion.",
+      "confidence": "verified_on_official_website",
+      "note": "Privacy Policy and Disclaimer page on the website.",
+      "source_url": "https://inngoodhand.com/privacy-policy/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "No cancellation, rescheduling, refund, no-show or payment terms are published."
+    },
+    {
+      "key": "payment",
+      "value": "No payment methods, deposits or payment terms are published on the website.",
+      "confidence": "not_published",
+      "note": "Homepage, contact form and privacy policy reviewed; no payment information shown.",
+      "source_url": "https://inngoodhand.com/",
+      "source_date": "2026-12-14",
+      "safe_to_state": true,
+      "caveat": "Confirm current payment options directly with Inn Good Hands."
+    }
+  ],
+  "packages": [],
+  "promotions": [],
+  "unknown_topics": [
+    "grooming, nail bar and treatment prices, add-on charges, discounts and promotions",
+    "live appointment availability, open slots, waiting times and same-day bookings",
+    "confirmed bookings, slot reservations and payment status",
+    "holiday timings, weekly offs and changes to the published shop timings",
+    "payment methods, deposits, refunds, cancellation, rescheduling and no-show policy terms",
+    "pickup, drop-off, home visits and doorstep service, which the website does not publish",
+    "medical, skin, parasite or vaccination advice for pets, and medical or nail-health advice for people",
+    "individual groomer or nail technician names, credentials, background checks and assignment",
+    "product brand names, ingredient lists and allergen contents",
+    "insurance, liability and compensation terms",
+    "human handoff, callbacks and message forwarding"
+  ]
+}
