@@ -135,7 +135,7 @@ def test_website_question_points_to_the_official_site(engine) -> None:
 
     reply = result["response"].casefold()
     assert "inngoodhand.com" in reply
-    assert "cannot" in reply or "can't" in reply
+    assert "+91 9820633006" in result["response"]
 
 
 def test_multiple_services_are_summarised_without_inventing_details(engine) -> None:
